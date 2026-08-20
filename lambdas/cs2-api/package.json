@@ -1,0 +1,11 @@
+{
+  "name": "cs2-api",
+  "version": "1.0.0",
+  "description": "CS2 Stats API Lambda",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "3.621.0",
+    "@aws-sdk/lib-dynamodb": "3.621.0",
+    "@aws-sdk/client-ec2": "3.621.0"
+  }
+}

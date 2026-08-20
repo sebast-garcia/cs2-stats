@@ -1,0 +1,7 @@
+[Unit]
+Description=CS2 Auto-Shutdown Check (no players = shutdown after 30min)
+
+[Service]
+Type=oneshot
+ExecStart=/home/cs2/cs2-auto-shutdown.sh
+User=cs2

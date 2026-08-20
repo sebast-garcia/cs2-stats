@@ -1,0 +1,7 @@
+node_modules/
+*.zip
+*.pem
+*.b64
+aws.txt
+github.txt
+datos.txt

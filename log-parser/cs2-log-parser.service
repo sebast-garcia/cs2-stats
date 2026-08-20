@@ -1,0 +1,16 @@
+[Unit]
+Description=CS2 Log Parser - UDP listener + DynamoDB
+After=network.target cs2-server.service
+Wants=cs2-server.service
+
+[Service]
+Type=simple
+User=cs2
+WorkingDirectory=/home/cs2/log-parser
+ExecStart=/usr/bin/node /home/cs2/log-parser/index.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
